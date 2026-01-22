@@ -1,0 +1,10 @@
+# Entorno virtual
+myenv/
+
+# Archivos compilados
+__pycache__/
+*.pyc
+
+# Configuración del sistema
+.DS_Store
+.env
